@@ -18,3 +18,4 @@ pydantic-settings
 aiohttp
 PyJWT
 pyarrow
+fastapi
