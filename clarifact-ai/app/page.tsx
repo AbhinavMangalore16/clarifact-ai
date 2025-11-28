@@ -53,7 +53,7 @@ const MOCK_CHART_DATA = [
 
 const COLORS = ['#10B981', '#F59E0B', '#EF4444', '#7F1D1D'];
 
-const API_URL = "http://localhost:8000"; // Assuming backend runs locally
+const API_URL = "https://clarifact-ai.onrender.com"; // Assuming backend runs locally
 
 // --- COMPONENT: RISK METER ---
 const RiskMeter = ({ score }: any) => {
